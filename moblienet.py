@@ -15,8 +15,6 @@ class SqueezeBlock(nn.Module):
         out = out.view(batch, channels, 1, 1)
         # out = hard_sigmoid(out)
 
-        return out * x
-
 
 class MobileBlock(nn.Module):
     def __init__(self, in_channels, out_channels, kernal_size, stride, nonLinear, SE, exp_size):
